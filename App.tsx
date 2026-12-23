@@ -21,7 +21,19 @@ const cardImages: Record<string, any> = {
   "ST01-003": require("./assets/unit-cards/ST01-003.png"), "ST01-004": require("./assets/unit-cards/ST01-004.png"),
   "ST01-005": require("./assets/unit-cards/ST01-005.png"), "ST01-006": require("./assets/unit-cards/ST01-006.png"),
   "EX01-001": require("./assets/unit-cards/EX01-001.png"), "EX01-002": require("./assets/unit-cards/EX01-002.png"), "EX01-003": require("./assets/unit-cards/EX01-003.png"),
-  "EX02-001": require("./assets/unit-cards/EX02-001.png"), "EX02-002": require("./assets/unit-cards/EX02-002.png"), "EX02-003": require("./assets/unit-cards/EX02-003.png")
+  "EX02-001": require("./assets/unit-cards/EX02-001.png"), "EX02-002": require("./assets/unit-cards/EX02-002.png"), "EX02-003": require("./assets/unit-cards/EX02-003.png"),
+  "DX01-001": require("./assets/unit-cards/DX01-001.png"),
+  "DX01-002": require("./assets/unit-cards/DX01-002.png"),
+  "DX01-003": require("./assets/unit-cards/DX01-003.png"),
+  "DX01-004": require("./assets/unit-cards/DX01-004.png"),
+  "DX01-005": require("./assets/unit-cards/DX01-005.png"),
+  "DX01-006": require("./assets/unit-cards/DX01-006.png"),
+  "DX01-007": require("./assets/unit-cards/DX01-007.png"),
+  "DX01-008": require("./assets/unit-cards/DX01-008.png"),
+  "DX01-009": require("./assets/unit-cards/DX01-009.png"),
+  "DX01-010": require("./assets/unit-cards/DX01-010.png"),
+  "DX01-011": require("./assets/unit-cards/DX01-011.png"),
+  "DX01-012": require("./assets/unit-cards/DX01-012.png")
 };
 const unitCodePrefixes = ["All", ...Array.from(new Set(officialUnits.map(u => u.id.split("-")[0].toUpperCase()))).sort()];
 const statusOptions = ["Disarm", "Fracture", "Slow"];

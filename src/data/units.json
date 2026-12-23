@@ -651,5 +651,593 @@
     ],
     "source": "Unit_Cards_EX02_A4.pdf, page 3",
     "sourceVersion": "EX02"
+  },
+  {
+    "id": "DX01-001",
+    "name": "Gundam",
+    "modelNumber": "RX-78-2",
+    "signatureTitle": "Committed to the End",
+    "startingTimelineValue": 4,
+    "hp": 12,
+    "vp": 8,
+    "traits": [
+      "Committed to the End",
+      "Amuro Ray",
+      "Earth Federation"
+    ],
+    "weapons": [
+      {
+        "name": "Beam Rifle",
+        "stats": {
+          "range": 2,
+          "accuracy": 3,
+          "damage": 4
+        },
+        "effects": [
+          "After Combat Damage: Fracture the target."
+        ]
+      },
+      {
+        "name": "Hyper Bazooka",
+        "stats": {
+          "range": 4,
+          "accuracy": 4,
+          "damage": 7
+        },
+        "effects": [
+          "Strength +3 while targeting enemies worth 9 or more VP."
+        ],
+        "criticalEffect": "Damage +1 for each Critical rolled (max. +4)."
+      }
+    ],
+    "abilities": [
+      {
+        "name": "Newtype Reflexes",
+        "type": "RESPONSE",
+        "description": "After Attack Roll: If this unit is attacking, it sets 2 of those dice to Critical.",
+        "cost": "Energy 1"
+      },
+      {
+        "name": "Federation Icon",
+        "type": "COMMAND",
+        "description": "Another allied Earth Federation unit within 4 hexes Moves 2."
+      }
+    ],
+    "source": "Unit_Cards_DX01_A4.pdf, page 1",
+    "sourceVersion": "DX01"
+  },
+  {
+    "id": "DX01-002",
+    "name": "Guncannon",
+    "modelNumber": "RX-77-2",
+    "signatureTitle": "Bastion of Fire",
+    "startingTimelineValue": 2,
+    "hp": 14,
+    "vp": 8,
+    "traits": [
+      "Bastion of Fire",
+      "Kai Shiden",
+      "Earth Federation"
+    ],
+    "weapons": [
+      {
+        "name": "240mm Low-Recoil Cannon",
+        "stats": {
+          "range": 2,
+          "accuracy": 3,
+          "damage": 3
+        },
+        "criticalEffect": "Disarm the target."
+      },
+      {
+        "name": "Beam Rifle",
+        "stats": {
+          "range": 3,
+          "accuracy": 3,
+          "damage": 4
+        },
+        "effects": [
+          "After Attack Roll: Push 2 the target."
+        ],
+        "criticalEffect": "Gain Energy 1."
+      }
+    ],
+    "abilities": [
+      {
+        "name": "Cowardly Shot",
+        "type": "RESPONSE",
+        "description": "After Combat Damage: If this unit attacked, Slow the target.",
+        "cost": "Energy 1"
+      },
+      {
+        "name": "Reactive Fire",
+        "type": "RESPONSE",
+        "description": "After an enemy ends its movement adjacent to this unit: Deal Damage 2 to that enemy."
+      }
+    ],
+    "source": "Unit_Cards_DX01_A4.pdf, page 2",
+    "sourceVersion": "DX01"
+  },
+  {
+    "id": "DX01-003",
+    "name": "Guntank",
+    "modelNumber": "RX-75",
+    "signatureTitle": "Long-Range Support",
+    "startingTimelineValue": 3,
+    "hp": 11,
+    "vp": 7,
+    "traits": [
+      "Long-Range Support",
+      "Hayato Kobayashi",
+      "Earth Federation"
+    ],
+    "weapons": [
+      {
+        "name": "Quadruple Bop Missile",
+        "stats": {
+          "range": 2,
+          "accuracy": "SP",
+          "damage": 3
+        },
+        "criticalEffect": "Damage +1."
+      },
+      {
+        "name": "120mm Low-Recoil Cannons",
+        "stats": {
+          "range": 4,
+          "accuracy": 4,
+          "damage": 7
+        },
+        "criticalEffect": "Disarm the target."
+      }
+    ],
+    "abilities": [
+      {
+        "name": "Long Range Assault",
+        "type": "COMMAND",
+        "description": "Low-Recoil Cannons gains Range +3 and ignores Line of Sight this activation.",
+        "cost": "Energy 1"
+      },
+      {
+        "name": "Entrenched",
+        "type": "ONGOING",
+        "description": "While this unit is on or adjacent to an Objective, it gains Strength +2 and cannot be moved by enemies."
+      },
+      {
+        "name": "Fueled",
+        "type": "RESPONSE",
+        "description": "After this unit deploys: It gains Energy 1."
+      }
+    ],
+    "source": "Unit_Cards_DX01_A4.pdf, page 3",
+    "sourceVersion": "DX01"
+  },
+  {
+    "id": "DX01-004",
+    "name": "GM",
+    "modelNumber": "RGM-79",
+    "signatureTitle": "Federation Backbone",
+    "startingTimelineValue": 1,
+    "hp": 10,
+    "vp": 6,
+    "traits": [
+      "Federation Backbone",
+      "Earth Federation",
+      "Mass Produced"
+    ],
+    "weapons": [
+      {
+        "name": "Beam Spray Gun",
+        "stats": {
+          "range": 2,
+          "accuracy": 3,
+          "damage": 2
+        },
+        "effects": [
+          "Accuracy +1."
+        ],
+        "criticalEffect": "Push 1 the target."
+      },
+      {
+        "name": "Beam Saber",
+        "stats": {
+          "range": 3,
+          "accuracy": 1,
+          "damage": 6
+        },
+        "criticalEffect": "Destroy 1 Upgrade on the target."
+      }
+    ],
+    "abilities": [
+      {
+        "name": "Guard",
+        "type": "RESPONSE",
+        "description": "After Attack Roll: If this unit used Challenge this attack, it gains 1 Shield Upgrade.",
+        "cost": "Energy 1"
+      },
+      {
+        "name": "Basic Model",
+        "type": "RESPONSE",
+        "description": "When this unit is defeated: It takes 1 less Timeline penalty."
+      },
+      {
+        "name": "Challenge",
+        "type": "RESPONSE",
+        "description": "Before Attack Roll: If this unit is not defending, swap it with a defending ally within Range 2. This unit becomes the defender."
+      }
+    ],
+    "source": "Unit_Cards_DX01_A4.pdf, page 4",
+    "sourceVersion": "DX01"
+  },
+  {
+    "id": "DX01-005",
+    "name": "Ball",
+    "modelNumber": "RB-79",
+    "signatureTitle": "Tactical Pod",
+    "startingTimelineValue": 2,
+    "hp": 10,
+    "vp": 5,
+    "traits": [
+      "Tactical Pod",
+      "Earth Federation",
+      "Mass Produced"
+    ],
+    "weapons": [
+      {
+        "name": "180mm Cannon",
+        "stats": {
+          "range": 2,
+          "accuracy": 3,
+          "damage": 3
+        },
+        "criticalEffect": "Gain Energy 1."
+      }
+    ],
+    "abilities": [
+      {
+        "name": "Emergency Repairs",
+        "type": "COMMAND",
+        "description": "Another allied unit within Range 3 Repairs Damage 1 for each Garrison you've Rescued.",
+        "cost": "Energy 1"
+      },
+      {
+        "name": "Altitude Control Vernier",
+        "type": "RESPONSE",
+        "description": "After this unit Rescues a Garrison: Move 2."
+      },
+      {
+        "name": "Hover",
+        "type": "ONGOING",
+        "description": "This unit ignores terrain movement penalties."
+      }
+    ],
+    "source": "Unit_Cards_DX01_A4.pdf, page 5",
+    "sourceVersion": "DX01"
+  },
+  {
+    "id": "DX01-006",
+    "name": "White Base",
+    "modelNumber": "SCV-70",
+    "signatureTitle": "Trojan Horse",
+    "startingTimelineValue": 5,
+    "hp": 30,
+    "vp": 15,
+    "traits": [
+      "Trojan Horse",
+      "Bright Noa",
+      "Earth Federation",
+      "Carrier"
+    ],
+    "weapons": [
+      {
+        "name": "2-Barrel Main Guns",
+        "stats": {
+          "range": 5,
+          "accuracy": 5,
+          "damage": 10
+        },
+        "criticalEffect": "Damage +1 for each Critical rolled (max. +4)."
+      }
+    ],
+    "abilities": [
+      {
+        "name": "Battlefield Assistance",
+        "type": "COMMAND",
+        "description": "Another allied unit within 4 hexes Repairs Damage 2.",
+        "cost": "Energy 1"
+      }
+    ],
+    "source": "Unit_Cards_DX01_A4.pdf, page 6",
+    "sourceVersion": "DX01"
+  },
+  {
+    "id": "DX01-007",
+    "name": "Zaku I",
+    "modelNumber": "MS-05B",
+    "signatureTitle": "Early Prototype",
+    "startingTimelineValue": 1,
+    "hp": 9,
+    "vp": 5,
+    "traits": [
+      "Early Prototype",
+      "Zeon",
+      "Mass Produced"
+    ],
+    "weapons": [
+      {
+        "name": "Knuckle Shield",
+        "stats": {
+          "range": 2,
+          "accuracy": 1,
+          "damage": 3
+        },
+        "criticalEffect": "Push 2 the target."
+      },
+      {
+        "name": "Zaku Bazooka",
+        "stats": {
+          "range": 3,
+          "accuracy": 3,
+          "damage": 5
+        },
+        "criticalEffect": "Damage +1."
+      }
+    ],
+    "abilities": [
+      {
+        "name": "Push Through",
+        "type": "COMMAND",
+        "description": "Move 1. Push 2 an adjacent enemy unit.",
+        "cost": "Energy 1"
+      },
+      {
+        "name": "Basic Model",
+        "type": "RESPONSE",
+        "description": "When this unit is defeated: It takes 1 less Timeline penalty."
+      }
+    ],
+    "source": "Unit_Cards_DX01_A4.pdf, page 7",
+    "sourceVersion": "DX01"
+  },
+  {
+    "id": "DX01-008",
+    "name": "Rick Dom",
+    "modelNumber": "MS-09R",
+    "signatureTitle": "Charging Bulwark",
+    "startingTimelineValue": 3,
+    "hp": 12,
+    "vp": 6,
+    "traits": [
+      "Charging Bulwark",
+      "Zeon",
+      "Mass Produced"
+    ],
+    "weapons": [
+      {
+        "name": "Heat Saber",
+        "stats": {
+          "range": 2,
+          "accuracy": 1,
+          "damage": 4
+        },
+        "criticalEffect": "Slow the target."
+      },
+      {
+        "name": "Giant Bazooka",
+        "stats": {
+          "range": 4,
+          "accuracy": 4,
+          "damage": 7
+        },
+        "effects": [
+          "After Attack Roll: Destroy 1 Upgrade on the target."
+        ],
+        "criticalEffect": "Damage +1."
+      }
+    ],
+    "abilities": [
+      {
+        "name": "Tri-Star Assault",
+        "type": "RESPONSE",
+        "description": "After Combat Damage: If an enemy within Range 4 attacked another ally, deal Damage 3 to that enemy.",
+        "cost": "Energy 1"
+      },
+      {
+        "name": "Hover",
+        "type": "ONGOING",
+        "description": "This unit ignores terrain movement penalties."
+      }
+    ],
+    "source": "Unit_Cards_DX01_A4.pdf, page 8",
+    "sourceVersion": "DX01"
+  },
+  {
+    "id": "DX01-009",
+    "name": "Zeong",
+    "modelNumber": "MSN-02",
+    "signatureTitle": "Zeon's Final Weapon",
+    "startingTimelineValue": 3,
+    "hp": 13,
+    "vp": 9,
+    "traits": [
+      "Zeon's Final Weapon",
+      "Char Aznable",
+      "Zeon"
+    ],
+    "weapons": [
+      {
+        "name": "Waist Mega Particle Cannon",
+        "stats": {
+          "range": 2,
+          "accuracy": 2,
+          "damage": 4
+        },
+        "criticalEffect": "Slow the target."
+      },
+      {
+        "name": "Arm Mega Particle Cannon",
+        "stats": {
+          "range": 4,
+          "accuracy": "SP",
+          "damage": 6
+        },
+        "effects": [
+          "Before Attack Roll: Once per attack, this unit may spend up to Energy 1 to gain Strength +2 this attack."
+        ],
+        "criticalEffect": "Damage +1."
+      }
+    ],
+    "abilities": [
+      {
+        "name": "Emergency Escape",
+        "type": "RESPONSE",
+        "description": "When this unit would be defeated: Remove all Damage from it and it transforms into Zeong Head instead.",
+        "cost": "Energy 1"
+      },
+      {
+        "name": "Judgement of Zeon",
+        "type": "ONGOING",
+        "description": "Increase the non-combat Damage dealt to enemies by this unit and other allied Zeon units within 4 hexes of it by 1."
+      },
+      {
+        "name": "Hover",
+        "type": "ONGOING",
+        "description": "This unit ignores terrain movement penalties."
+      }
+    ],
+    "source": "Unit_Cards_DX01_A4.pdf, page 9",
+    "sourceVersion": "DX01"
+  },
+  {
+    "id": "DX01-010",
+    "name": "Zaku Minelayer",
+    "modelNumber": "MS-06F",
+    "signatureTitle": "Minefield Architect",
+    "startingTimelineValue": 2,
+    "hp": 12,
+    "vp": 7,
+    "traits": [
+      "Minefield Architect",
+      "Zeon",
+      "Space Mines ×6"
+    ],
+    "weapons": [
+      {
+        "name": "Heat Hawk",
+        "stats": {
+          "range": 2,
+          "accuracy": 1,
+          "damage": 3
+        },
+        "criticalEffect": "Disarm the target."
+      },
+      {
+        "name": "Machine Gun",
+        "stats": {
+          "range": 3,
+          "accuracy": 3,
+          "damage": 5
+        },
+        "criticalEffect": "Push 2 the target."
+      }
+    ],
+    "abilities": [
+      {
+        "name": "Mine Cluster",
+        "type": "COMMAND",
+        "description": "Deploy up to 2 Space Mines on empty hexes within Range 3.",
+        "cost": "Energy 1"
+      },
+      {
+        "name": "Mine Pack Thrusters",
+        "type": "COMMAND",
+        "description": "Move 1 towards or away from an allied Space Mine within Range 3. Add any number of allied Space Mines this unit is on or adjacent to to its supply."
+      }
+    ],
+    "source": "Unit_Cards_DX01_A4.pdf, page 10",
+    "sourceVersion": "DX01"
+  },
+  {
+    "id": "DX01-011",
+    "name": "Oggo",
+    "modelNumber": "MP-02A",
+    "signatureTitle": "Last Reserves",
+    "startingTimelineValue": 2,
+    "hp": 8,
+    "vp": 5,
+    "traits": [
+      "Last Reserves",
+      "Zeon",
+      "Mass Produced"
+    ],
+    "weapons": [
+      {
+        "name": "120mm Machine Gun",
+        "stats": {
+          "range": 2,
+          "accuracy": 3,
+          "damage": 3
+        },
+        "criticalEffect": "Disarm the target."
+      }
+    ],
+    "abilities": [
+      {
+        "name": "Saturated Fire",
+        "type": "COMMAND",
+        "description": "120mm Machine Gun targets an additional enemy within Range 3 this activation.",
+        "cost": "Energy 1"
+      },
+      {
+        "name": "Artillery Support",
+        "type": "RESPONSE",
+        "description": "After Combat Damage: Deal Damage 1 to each enemy within Range 3 that was attacked by another ally."
+      },
+      {
+        "name": "Hover",
+        "type": "ONGOING",
+        "description": "This unit ignores terrain movement penalties."
+      }
+    ],
+    "source": "Unit_Cards_DX01_A4.pdf, page 11",
+    "sourceVersion": "DX01"
+  },
+  {
+    "id": "DX01-012",
+    "name": "Musai",
+    "modelNumber": "Not listed",
+    "signatureTitle": "Light Cruiser",
+    "startingTimelineValue": 5,
+    "hp": 20,
+    "vp": 12,
+    "traits": [
+      "Light Cruiser",
+      "Zeon",
+      "Carrier"
+    ],
+    "weapons": [
+      {
+        "name": "Twin Mega Particle Gun",
+        "stats": {
+          "range": 5,
+          "accuracy": 5,
+          "damage": 13
+        },
+        "effects": [
+          "Strength +3 when targeting Carriers."
+        ],
+        "criticalEffect": "Damage +1 for each Critical rolled (max. +4)."
+      }
+    ],
+    "abilities": [
+      {
+        "name": "Call to Arms",
+        "type": "COMMAND",
+        "description": "Another allied unit within 4 hexes deals Damage 2 to an enemy unit within Range 2 of it.",
+        "cost": "Energy 1"
+      }
+    ],
+    "source": "Unit_Cards_DX01_A4.pdf, page 12",
+    "sourceVersion": "DX01"
   }
 ]

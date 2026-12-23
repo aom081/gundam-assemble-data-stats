@@ -65,3 +65,29 @@ Battle session data is saved locally on the device. It is not synchronized to an
 ## In-app Core Rulebook
 
 The CORE RULES tab includes searchable text extracted page-by-page from the user-supplied `GA_Official Core Rulebook_en_1211.pdf` (Official Core Rulebook v1.3, updated December 11, 2026). Search supports multiple terms (all terms must appear on a page). Tap a result to expand the full extracted page. The original PDF is bundled in `assets/rulebook/` as a source reference.
+
+
+## DX01 Unit Cards
+
+The DX01 set contains 12 units (DX01-001 through DX01-012). Card images are stored in `assets/unit-cards/` and structured unit data is in `src/data/units.json`.
+
+## EAS Update (OTA) and Android APK
+
+This project is configured for EAS Update on the `preview` channel and internal Android APK builds. The app must first be rebuilt once with `expo-updates` included; an APK built before OTA was configured cannot receive EAS Updates.
+
+From the project root, run:
+
+```bash
+npm install
+npx expo install expo-updates
+npx expo-doctor
+npx eas-cli build --platform android --profile preview
+```
+
+After installing that new APK on the Android device, publish JavaScript/UI/assets updates with:
+
+```bash
+npx eas-cli update --channel preview --message "Describe the update"
+```
+
+The app checks for updates on launch. A downloaded update is normally applied on the next app launch. Native dependencies, native configuration, or Expo SDK changes still require a new APK. Keep `expo.version` unchanged for compatible OTA-only changes. When native runtime compatibility changes, increment `expo.version` and build a new APK.
