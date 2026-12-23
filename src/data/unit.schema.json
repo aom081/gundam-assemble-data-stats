@@ -1,0 +1,60 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Official Gundam Assemble Unit",
+  "type": "object",
+  "required": [
+    "id", "name", "modelNumber", "signatureTitle",
+    "startingTimelineValue", "hp", "vp", "traits",
+    "weapons", "abilities", "source", "sourceVersion"
+  ],
+  "properties": {
+    "id": { "type": "string" },
+    "name": { "type": "string" },
+    "modelNumber": { "type": "string" },
+    "signatureTitle": { "type": "string" },
+    "startingTimelineValue": { "type": ["string", "number"] },
+    "hp": { "type": "integer", "minimum": 0 },
+    "vp": { "type": "integer", "minimum": 0 },
+    "traits": { "type": "array", "items": { "type": "string" } },
+    "weapons": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["name"],
+        "properties": {
+          "name": { "type": "string" },
+          "stats": {
+            "type": "object",
+            "required": ["range", "accuracy", "damage"],
+            "properties": {
+              "range": { "type": "number" },
+              "accuracy": { "type": ["string", "number"] },
+              "damage": { "type": "number" }
+            },
+            "additionalProperties": false
+          },
+          "effects": { "type": "array", "items": { "type": "string" } },
+          "criticalEffect": { "type": "string" }
+        },
+        "additionalProperties": false
+      }
+    },
+    "abilities": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["name", "type", "description"],
+        "properties": {
+          "name": { "type": "string" },
+          "type": { "type": "string" },
+          "cost": { "type": "string" },
+          "description": { "type": "string" }
+        },
+        "additionalProperties": false
+      }
+    },
+    "source": { "type": "string" },
+    "sourceVersion": { "type": "string" }
+  },
+  "additionalProperties": false
+}

@@ -1,0 +1,655 @@
+[
+  {
+    "id": "ST01-001",
+    "name": "Gundam",
+    "modelNumber": "RX-78-2",
+    "signatureTitle": "Legendary Hero",
+    "startingTimelineValue": 2,
+    "hp": 15,
+    "vp": 8,
+    "traits": [
+      "Legendary Hero",
+      "Amuro Ray",
+      "Earth Federation"
+    ],
+    "weapons": [
+      {
+        "name": "Vulcan Guns",
+        "stats": {
+          "range": 2,
+          "accuracy": 2,
+          "damage": 3
+        },
+        "criticalEffect": "Roll 2 additional dice."
+      },
+      {
+        "name": "Beam Saber",
+        "stats": {
+          "range": 3,
+          "accuracy": 1,
+          "damage": 6
+        },
+        "effects": [
+          "After Attack Roll: Deactivate all Shield Upgrades on the target."
+        ],
+        "criticalEffect": "Damage +2."
+      }
+    ],
+    "abilities": [
+      {
+        "name": "Frenzied Charge",
+        "type": "COMMAND",
+        "cost": "Energy 1",
+        "description": "Move 2. Beam Saber gains Strength +1 this activation for each Garrison you've Rescued."
+      },
+      {
+        "name": "Escape from Side 7",
+        "type": "RESPONSE",
+        "description": "After this unit Rescues a Garrison: Gain Energy 1."
+      }
+    ],
+    "source": "Unit_Cards_ST01_A4.pdf, page 1",
+    "sourceVersion": "ST01"
+  },
+  {
+    "id": "ST01-002",
+    "name": "Wing Gundam Zero (EW)",
+    "modelNumber": "XXXG-00W0",
+    "signatureTitle": "Wing of Destruction",
+    "startingTimelineValue": 3,
+    "hp": 12,
+    "vp": 9,
+    "traits": [
+      "Wing of Destruction",
+      "Heero Yuy",
+      "G Team"
+    ],
+    "weapons": [
+      {
+        "name": "Beam Saber",
+        "stats": {
+          "range": 2,
+          "accuracy": 1,
+          "damage": 4
+        },
+        "effects": [
+          "After Combat Damage: This unit Moves 2, ignoring Engagement."
+        ]
+      },
+      {
+        "name": "Twin Buster Rifle",
+        "stats": {
+          "range": 4,
+          "accuracy": "SP",
+          "damage": 6
+        },
+        "criticalEffect": "Damage +1 for each Critical rolled (max. +4)."
+      }
+    ],
+    "abilities": [
+      {
+        "name": "Full Power",
+        "type": "COMMAND",
+        "cost": "Energy 1",
+        "description": "This unit gains Strength +3 this activation."
+      },
+      {
+        "name": "Zero System",
+        "type": "ONGOING",
+        "description": "This unit's attacks count 7s and 8s as Critical."
+      },
+      {
+        "name": "Hover",
+        "type": "ONGOING",
+        "description": "This unit ignores terrain movement penalties."
+      }
+    ],
+    "source": "Unit_Cards_ST01_A4.pdf, page 2",
+    "sourceVersion": "ST01"
+  },
+  {
+    "id": "ST01-003",
+    "name": "Gundam Barbatos Lupus Rex",
+    "modelNumber": "ASW-G-08",
+    "signatureTitle": "Final Stand",
+    "startingTimelineValue": 2,
+    "hp": 17,
+    "vp": 10,
+    "traits": [
+      "Final Stand",
+      "Mikazuki Augus",
+      "Tekkadan"
+    ],
+    "weapons": [
+      {
+        "name": "Rex Claws",
+        "stats": {
+          "range": 2,
+          "accuracy": 1,
+          "damage": 3
+        },
+        "criticalEffect": "Slow the target."
+      },
+      {
+        "name": "Tail Blade",
+        "stats": {
+          "range": 4,
+          "accuracy": 2,
+          "damage": 7
+        },
+        "effects": [
+          "Before Attack Roll: Pull 1 the target."
+        ],
+        "criticalEffect": "Damage +1."
+      }
+    ],
+    "abilities": [
+      {
+        "name": "Annihilate",
+        "type": "COMMAND",
+        "cost": "Energy 1",
+        "description": "If this unit made a Tail Blade attack this activation, it makes an additional Rex Claws attack at Timeline 0."
+      },
+      {
+        "name": "Alaya-Vijnana Exertion",
+        "type": "COMMAND",
+        "description": "Deal Damage 3 to this unit. Move 2."
+      },
+      {
+        "name": "Fight to the End",
+        "type": "ONGOING",
+        "description": "While this unit has 6 or more Damage: its attacks gain Strength +1. While it has 12 or more Damage: its attacks gain an additional Strength +1."
+      }
+    ],
+    "source": "Unit_Cards_ST01_A4.pdf, page 3",
+    "sourceVersion": "ST01"
+  },
+  {
+    "id": "ST01-004",
+    "name": "Char's Zaku II",
+    "modelNumber": "MS-06S",
+    "signatureTitle": "First Encounter",
+    "startingTimelineValue": 2,
+    "hp": 12,
+    "vp": 7,
+    "traits": [
+      "First Encounter",
+      "Char Aznable",
+      "Zeon"
+    ],
+    "weapons": [
+      {
+        "name": "Heat Hawk",
+        "stats": {
+          "range": 2,
+          "accuracy": 1,
+          "damage": 4
+        },
+        "effects": [
+          "After Combat Damage: Fracture the target."
+        ],
+        "criticalEffect": "Disarm the target."
+      },
+      {
+        "name": "Zaku Bazooka",
+        "stats": {
+          "range": 4,
+          "accuracy": 4,
+          "damage": 7
+        },
+        "effects": [
+          "After Combat Damage: Make an additional Dash at Timeline 0."
+        ],
+        "criticalEffect": "Damage +2."
+      }
+    ],
+    "abilities": [
+      {
+        "name": "Checkmate",
+        "type": "COMMAND",
+        "cost": "Energy 1",
+        "description": "This unit's attacks gain Accuracy +2 and After Attack Roll: Destroy 1 Upgrade on the target."
+      },
+      {
+        "name": "Three-Times Faster",
+        "type": "ONGOING",
+        "description": "This unit Moves 1 additional hex when Dashing."
+      },
+      {
+        "name": "Char Kick",
+        "type": "RESPONSE",
+        "description": "After this unit Dashes: it deals Damage 1 to an adjacent enemy."
+      }
+    ],
+    "source": "Unit_Cards_ST01_A4.pdf, page 4",
+    "sourceVersion": "ST01"
+  },
+  {
+    "id": "ST01-005",
+    "name": "Gundam Epyon (EW)",
+    "modelNumber": "OZ-13MS",
+    "signatureTitle": "Crimson Cataclysm",
+    "startingTimelineValue": 3,
+    "hp": 15,
+    "vp": 9,
+    "traits": [
+      "Crimson Cataclysm",
+      "Zechs Merquise",
+      "White Fang",
+      "OZ"
+    ],
+    "weapons": [
+      {
+        "name": "Heat Rod",
+        "stats": {
+          "range": 2,
+          "accuracy": 2,
+          "damage": 3
+        },
+        "effects": [
+          "Before Attack Roll: Pull 1 the target."
+        ],
+        "criticalEffect": "Disarm the target."
+      },
+      {
+        "name": "Beam Sword",
+        "stats": {
+          "range": 3,
+          "accuracy": 1,
+          "damage": 7
+        },
+        "criticalEffect": "Damage +1."
+      }
+    ],
+    "abilities": [
+      {
+        "name": "No Escape",
+        "type": "COMMAND",
+        "cost": "Energy 1",
+        "description": "Slow an enemy unit within Range 2."
+      },
+      {
+        "name": "Exploit Weakness",
+        "type": "ONGOING",
+        "description": "This unit's attacks gain Strength +2 against enemies with status effects."
+      },
+      {
+        "name": "Hover",
+        "type": "ONGOING",
+        "description": "This unit ignores terrain movement penalties."
+      }
+    ],
+    "source": "Unit_Cards_ST01_A4.pdf, page 5",
+    "sourceVersion": "ST01"
+  },
+  {
+    "id": "ST01-006",
+    "name": "Gundam Vidar",
+    "modelNumber": "ASW-G-XX",
+    "signatureTitle": "Cold Justice",
+    "startingTimelineValue": 1,
+    "hp": 13,
+    "vp": 7,
+    "traits": [
+      "Cold Justice",
+      "Vidar",
+      "Gjallarhorn"
+    ],
+    "weapons": [
+      {
+        "name": "Handguns",
+        "stats": {
+          "range": 3,
+          "accuracy": 2,
+          "damage": 3
+        },
+        "effects": [
+          "After Combat Damage: Repeat this attack at Timeline 0 without this ability."
+        ]
+      },
+      {
+        "name": "Burst Saber",
+        "stats": {
+          "range": 4,
+          "accuracy": 1,
+          "damage": 8
+        },
+        "criticalEffect": "Damage +2."
+      }
+    ],
+    "abilities": [
+      {
+        "name": "Hunter's Edge",
+        "type": "COMMAND",
+        "cost": "Energy 1",
+        "description": "Push 2 an adjacent enemy and deal Damage 1 to it."
+      },
+      {
+        "name": "Alaya-Vijnana Type E System",
+        "type": "COMMAND",
+        "description": "If you control 2 or more Objectives, Move 2 and this unit gains Strength +1 this activation."
+      }
+    ],
+    "source": "Unit_Cards_ST01_A4_A4.pdf, page 6",
+    "sourceVersion": "ST01"
+  },
+  {
+    "id": "EX01-001",
+    "name": "Unicorn Gundam (Destroy Mode)",
+    "modelNumber": "RX-0",
+    "signatureTitle": "Laplace's Guardian",
+    "startingTimelineValue": 3,
+    "hp": 14,
+    "vp": 10,
+    "traits": [
+      "Laplace's Guardian",
+      "Banagher Links",
+      "Civilian",
+      "Earth Federation",
+      "Londo Bell"
+    ],
+    "weapons": [
+      {
+        "name": "Beam Saber",
+        "stats": {
+          "range": 2,
+          "accuracy": 1,
+          "damage": 4
+        },
+        "criticalEffect": "After Combat Damage: Gain 1 Strength Upgrade."
+      },
+      {
+        "name": "Beam Magnum",
+        "stats": {
+          "range": 4,
+          "accuracy": 4,
+          "damage": 8
+        },
+        "criticalEffect": "Damage +1 for each Upgrade on this unit (max. +4)."
+      }
+    ],
+    "abilities": [
+      {
+        "name": "Psycho-Frame Synchrony",
+        "type": "RESPONSE",
+        "cost": "Energy 1",
+        "description": "Before Attack Roll: Another attacker within Range 3 gets Strength +1 this attack for each Strength Upgrade on this unit."
+      },
+      {
+        "name": "Newtype Destroyer",
+        "type": "ONGOING",
+        "description": "Enemies can't use RESPONSE abilities while this unit is attacking or being attacked."
+      }
+    ],
+    "source": "Unit_Cards_EX01_A4.pdf, page 1",
+    "sourceVersion": "EX01"
+  },
+  {
+    "id": "EX01-002",
+    "name": "Torohachi",
+    "modelNumber": "TOLRO-800",
+    "signatureTitle": "Petite Mobile Suit",
+    "startingTimelineValue": 1,
+    "hp": 8,
+    "vp": 5,
+    "traits": [
+      "Petite Mobile Suit",
+      "Civilian",
+      "Earth Federation",
+      "Mass Produced"
+    ],
+    "weapons": [
+      {
+        "name": "Armored Frame",
+        "stats": {
+          "range": 2,
+          "accuracy": 1,
+          "damage": 3
+        },
+        "criticalEffect": "Damage +1 for each Shield Upgrade on this unit (max. +4)."
+      }
+    ],
+    "abilities": [
+      {
+        "name": "Rescue Maneuver",
+        "type": "COMMAND",
+        "cost": "Energy 1",
+        "description": "Rescue an allied Garrison within Range 3."
+      },
+      {
+        "name": "Supply",
+        "type": "RESPONSE",
+        "description": "After this unit Rescues a Garrison: Gain 1 Shield Upgrade."
+      },
+      {
+        "name": "Material Transfer",
+        "type": "COMMAND",
+        "description": "Redistribute Upgrades among this unit and another allied unit within Range 3."
+      }
+    ],
+    "source": "Unit_Cards_EX01_A4.pdf, page 2",
+    "sourceVersion": "EX01"
+  },
+  {
+    "id": "EX01-003",
+    "name": "Delta Plus",
+    "modelNumber": "MSN-001A1",
+    "signatureTitle": "Rapid Response",
+    "startingTimelineValue": 2,
+    "hp": 11,
+    "vp": 7,
+    "traits": [
+      "Rapid Response",
+      "Riddhe Marcenas",
+      "Earth Federation",
+      "Londo Bell"
+    ],
+    "weapons": [
+      {
+        "name": "Twin-Barreled Grenade Launcher",
+        "stats": {
+          "range": 2,
+          "accuracy": 3,
+          "damage": 3
+        },
+        "criticalEffect": "Slow the target."
+      },
+      {
+        "name": "Beam Rifle",
+        "stats": {
+          "range": 4,
+          "accuracy": 5,
+          "damage": 6
+        },
+        "effects": [
+          "Strength +1 for each Speed Upgrade on this unit."
+        ],
+        "criticalEffect": "Gain 1 Speed Upgrade."
+      }
+    ],
+    "abilities": [
+      {
+        "name": "Blitzing Slash",
+        "type": "RESPONSE",
+        "cost": "Energy 1",
+        "description": "After this unit ends its movement: It deals Damage 1 to each enemy it moved adjacent to."
+      },
+      {
+        "name": "Jet Through",
+        "type": "ONGOING",
+        "description": "While this unit has at least 1 Speed Upgrade, it has Hover."
+      }
+    ],
+    "source": "Unit_Cards_EX01_A4.pdf, page 3",
+    "sourceVersion": "EX01"
+  },
+  {
+    "id": "EX02-001",
+    "name": "Gundam Aerial",
+    "modelNumber": "XVX-016",
+    "signatureTitle": "Protective Heroine",
+    "startingTimelineValue": 1,
+    "hp": 16,
+    "vp": 10,
+    "traits": [
+      "Protective Heroine",
+      "Suletta Mercury",
+      "Asticassia",
+      "BIT Stave ×1"
+    ],
+    "weapons": [
+      {
+        "name": "Beam Sabers",
+        "stats": {
+          "range": 2,
+          "accuracy": 1,
+          "damage": 3
+        },
+        "criticalEffect": "After Combat Damage: Repeat this attack at Timeline 0 without this ability."
+      },
+      {
+        "name": "Beam Rifle",
+        "stats": {
+          "range": 4,
+          "accuracy": 4,
+          "damage": 6
+        },
+        "effects": [
+          "Strength +1 for each allied RWS adjacent to the target."
+        ],
+        "criticalEffect": "Damage +2."
+      }
+    ],
+    "abilities": [
+      {
+        "name": "Permet Burst",
+        "type": "RESPONSE",
+        "cost": "Energy 1",
+        "description": "After Attack Roll: If this unit or another allied unit within Range 3 is attacking, set 1 die to a Critical."
+      },
+      {
+        "name": "BIT Stave Direct",
+        "type": "COMMAND",
+        "description": "Deploy or reposition this unit's BIT Stave on an empty hex within Range 3."
+      },
+      {
+        "name": "Challenge",
+        "type": "RESPONSE",
+        "description": "Before Attack Roll: If this unit is not defending, swap it with a defending ally within Range 2. This unit becomes the defender."
+      }
+    ],
+    "source": "Unit_Cards_EX02_A4.pdf, page 1",
+    "sourceVersion": "EX02"
+  },
+  {
+    "id": "EX02-002",
+    "name": "Gundam Pharact",
+    "modelNumber": "FP/A-77",
+    "signatureTitle": "Silent Hunter",
+    "startingTimelineValue": 2,
+    "hp": 12,
+    "vp": 7,
+    "traits": [
+      "Silent Hunter",
+      "Elan Ceres",
+      "Asticassia",
+      "Corax ×1"
+    ],
+    "weapons": [
+      {
+        "name": "Beak Foot",
+        "stats": {
+          "range": 2,
+          "accuracy": 3,
+          "damage": 3
+        },
+        "criticalEffect": "Roll 2 additional dice."
+      },
+      {
+        "name": "Beam Arquebus",
+        "stats": {
+          "range": 4,
+          "accuracy": 5,
+          "damage": 6
+        },
+        "effects": [
+          "After Attack Roll: Deactivate all Shield Upgrades on the target."
+        ],
+        "criticalEffect": "After Combat Damage: This unit Moves 2, ignoring Engagement."
+      }
+    ],
+    "abilities": [
+      {
+        "name": "Lockdown",
+        "type": "RESPONSE",
+        "cost": "Energy 1",
+        "description": "After Combat Damage: If this unit attacked an enemy adjacent to this unit's Corax, it applies Slow to that enemy unit."
+      },
+      {
+        "name": "Corax Direct",
+        "type": "COMMAND",
+        "description": "Deploy or reposition this unit's Corax on an empty hex within Range 4."
+      },
+      {
+        "name": "Hover",
+        "type": "ONGOING",
+        "description": "This unit ignores terrain movement penalties."
+      }
+    ],
+    "source": "Unit_Cards_EX02_A4.pdf, page 2",
+    "sourceVersion": "EX02"
+  },
+  {
+    "id": "EX02-003",
+    "name": "Darilbalde",
+    "modelNumber": "MD-0064",
+    "signatureTitle": "Frontline Duelist",
+    "startingTimelineValue": 3,
+    "hp": 13,
+    "vp": 8,
+    "traits": [
+      "Frontline Duelist",
+      "Guel Jeturk",
+      "Asticassia",
+      "Isvara B Type ×1"
+    ],
+    "weapons": [
+      {
+        "name": "Shackle Claw",
+        "stats": {
+          "range": 2,
+          "accuracy": 2,
+          "damage": 4
+        },
+        "effects": [
+          "After Attack Roll: Move 1 towards the target ignoring terrain penalties."
+        ],
+        "criticalEffect": "Disarm the target."
+      },
+      {
+        "name": "Beam Saber",
+        "stats": {
+          "range": 3,
+          "accuracy": 1,
+          "damage": 7
+        },
+        "criticalEffect": "Deal Damage 2 to each enemy adjacent to this unit's Isvara B Type."
+      }
+    ],
+    "abilities": [
+      {
+        "name": "Sundering Strike",
+        "type": "COMMAND",
+        "cost": "Energy 1",
+        "description": "Fracture an adjacent enemy unit."
+      },
+      {
+        "name": "Isvara B Type Direct",
+        "type": "COMMAND",
+        "description": "Deploy or reposition this unit's Isvara B Type on an empty hex within Range 2."
+      }
+    ],
+    "source": "Unit_Cards_EX02_A4.pdf, page 3",
+    "sourceVersion": "EX02"
+  }
+]

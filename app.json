@@ -1,0 +1,29 @@
+{
+  "expo": {
+    "name": "Gundam Assemble Data & Stats",
+    "slug": "gundam-assemble-data-stats",
+    "version": "1.2.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "dark",
+    "plugins": [
+      [
+        "expo-splash-screen",
+        {
+          "backgroundColor": "#0B1220",
+          "imageWidth": 200
+        }
+      ]
+    ],
+    "android": {
+      "package": "com.gundamassemble.datastats"
+    },
+    "ios": {
+      "bundleIdentifier": "com.gundamassemble.datastats"
+    },
+    "extra": {
+      "eas": {
+        "projectId": "40a65db8-2409-4739-b333-c62cbb24a390"
+      }
+    }
+  }
+}
