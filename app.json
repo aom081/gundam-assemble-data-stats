@@ -5,25 +5,26 @@
     "version": "1.2.0",
     "orientation": "portrait",
     "userInterfaceStyle": "dark",
-    "plugins": [
-      [
-        "expo-splash-screen",
-        {
-          "backgroundColor": "#0B1220",
-          "imageWidth": 200
-        }
-      ]
-    ],
+    "icon": "./assets/icon.png",
     "android": {
-      "package": "com.gundamassemble.datastats"
+      "package": "com.gundamassemble.datastats",
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/adaptive-icon.png",
+        "backgroundColor": "#0B1220"
+      }
     },
     "ios": {
       "bundleIdentifier": "com.gundamassemble.datastats"
     },
-    "extra": {
-      "eas": {
-        "projectId": "40a65db8-2409-4739-b333-c62cbb24a390"
-      }
-    }
+    "plugins": [
+      [
+        "expo-splash-screen",
+        {
+          "image": "./assets/splash.png",
+          "imageWidth": 200,
+          "backgroundColor": "#0B1220"
+        }
+      ]
+    ]
   }
 }
